@@ -92,7 +92,7 @@ export default function useNotifications(navigationRef) {
         };
     }, [user?.uid, user?.email]);
 
-    // Notification e click korle (app bondho thakleo) sothik screen e niye jabe
+
     useEffect(() => {
         if (!Notifications) return undefined;
         let mounted = true;
