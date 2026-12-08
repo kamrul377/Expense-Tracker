@@ -33,7 +33,7 @@ import {
   totals,
 } from '../utils/stats';
 
-// কার্ডের ব্যাকগ্রাউন্ডে মডার্ন লো-ওপাসিটি বাবল ডেকোরেশন
+
 const CardBubbles = ({ color = '#635BEB', variant = 'default' }) => {
   if (variant === 'compact') {
     return (
