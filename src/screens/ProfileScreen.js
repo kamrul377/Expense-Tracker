@@ -418,6 +418,7 @@ export default function ProfileScreen({ navigation }) {
           <Text style={styles.sectionTitle}>Manage</Text>
           <View style={styles.group}>
             <Row styles={styles} colors={colors} icon="shape-outline" tint="#3B82F6" label="Categories" subtitle="Add or remove your categories" onPress={() => navigation.navigate('Categories')} />
+            <Row styles={styles} colors={colors} divider icon="calendar-sync" tint="#F59E0B" label="Recurring transactions" subtitle="Rent, salary and monthly bills" onPress={() => navigation.navigate('Recurring')} />
             <Row styles={styles} colors={colors} divider icon="map-marker-path" tint="#10B981" label="Location tracker" subtitle="Places you visited" onPress={() => navigation.navigate('LocationTracker')} />
             <Row styles={styles} colors={colors} divider icon="account-group" tint="#6366F1" label="Group expenses" subtitle="Shared Expenses for Tours or Trips" onPress={() => navigation.navigate('Groups')} />
             {isStaff(role) && (

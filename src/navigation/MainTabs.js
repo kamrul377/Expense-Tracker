@@ -126,6 +126,10 @@ import BudgetsScreen from '../screens/BudgetsScreen';
 import ReportsScreen from '../screens/ReportsScreen';
 import ProfileScreen from '../screens/ProfileScreen';
 
+import { useEffect } from 'react'; // ager React import er sathe jog korte paren
+import { useData } from '../context/DataContext';
+import { runRecurring } from '../screens/RecurringScreen';
+
 // Top-tabs navigator rendered at the BOTTOM: tap a tab OR swipe left/right to change screen
 const Tab = createMaterialTopTabNavigator();
 
@@ -165,6 +169,12 @@ export default function MainTabs() {
     if (nav.canGoBack()) nav.goBack();
     else nav.navigate('Home');
   };
+
+
+const { addTransaction } = useData();
+useEffect(() => {
+  runRecurring(addTransaction);
+}, []);
 
   return (
     <View style={{ flex: 1, backgroundColor: colors.bg }}>

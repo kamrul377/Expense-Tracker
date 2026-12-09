@@ -22,7 +22,8 @@ import LocationTrackerScreen from '../screens/LocationTrackerScreen';
 import GroupsScreen from '../screens/GroupsScreen';
 import GroupDetailScreen from '../screens/GroupDetailScreen';
 import AddGroupExpenseScreen from '../screens/AddGroupExpenseScreen';
-import DeveloperScreen from '../screens/DeveloperScreen'; // <-- ১. ডেভেলপার স্ক্রিন এখানে ইমপোর্ট করা হলো (ফোল্ডার পাথ ঠিক আছে কিনা দেখে নেবেন)
+import DeveloperScreen from '../screens/DeveloperScreen';
+import RecurringScreen from '../screens/RecurringScreen';
 
 const Stack = createNativeStackNavigator();
 export const navigationRef = createNavigationContainerRef();
@@ -81,6 +82,7 @@ export default function RootNavigator() {
           <Stack.Screen name="Tabs" component={MainTabs} options={{ headerShown: false }} />
           <Stack.Screen name="AddTransaction" component={AddTransactionScreen} options={{ title: 'Transaction', presentation: 'modal' }} />
           <Stack.Screen name="Categories" component={CategoriesScreen} options={{ title: 'Manage Categories' }} />
+          <Stack.Screen name="Recurring" component={RecurringScreen} options={{ title: 'Recurring' }} />
           <Stack.Screen name="LocationTracker" component={LocationTrackerScreen} options={{ title: 'Location Tracker' }} />
           <Stack.Screen name="Groups" component={GroupsScreen} options={{ title: 'Group Expenses' }} />
           <Stack.Screen name="GroupDetail" component={GroupDetailScreen} options={{ title: 'Group' }} />
