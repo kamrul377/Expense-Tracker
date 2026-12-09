@@ -9,7 +9,7 @@ export default function DeveloperScreen({ navigation }) {
   const { colors, theme } = useAuth();
   const styles = useMemo(() => createStyles(colors), [colors]);
 
-  // দুই জন ডেভেলপারের তথ্য
+
   const developers = [
     {
       name: 'Kamrul Islam',
